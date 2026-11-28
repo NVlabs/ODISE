@@ -87,7 +87,7 @@ class VisualizationDemo(object):
     def predict(self, original_image):
         """
         Args:
-            original_image (np.ndarray): an image of shape (H, W, C) (in BGR order).
+            original_image (np.ndarray): an image of shape (H, W, C) (in RGB order).
 
         Returns:
             predictions (dict):
@@ -110,8 +110,7 @@ class VisualizationDemo(object):
     def run_on_image(self, image):
         """
         Args:
-            image (np.ndarray): an image of shape (H, W, C) (in BGR order).
-                This is the format used by OpenCV.
+            image (np.ndarray): an image of shape (H, W, C) (in RGB order).
         Returns:
             predictions (dict): the output of the model.
             vis_output (VisImage): the visualized image output.
